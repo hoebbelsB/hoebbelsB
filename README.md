@@ -2,7 +2,7 @@
 
 My name is **Julian**. I love making the web fast & teach people on how to do that themselves.
 
-🚀 **Lead Performance Engineer** @ [**PushBased**](https://push-based.io/)
+🚀 **Engineering Manager, Lead Performance Engineer** @ [**PushBased**](https://push-based.io/)
 
 
 🐦 [**Twitter**](https://twitter.com/hoebbelsB) • `@hoebbelsB`  
