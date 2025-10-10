@@ -15,6 +15,10 @@ Core maintainer of [`RxAngular`](https://github.com/rx-angular/rx-angular).
 
  A toolkit for Angular applications with the main focus on runtime performance, template rendering, and state management.
 
+## 📝 Articles
+
+* [What Is LCP And Why It Matters: Unlock Instant Page Experiences - Part 1](https://push-based.io/article/what-is-lcp-and-why-it-matters-unlock-instant-page-experiences-part-1)
+* [What Is LCP And Why It Matters: Unlock Instant Page Experiences - Part 2](https://push-based.io/article/what-is-lcp-and-why-it-matters-unlock-instant-page-experiences-part-2)
 
 ## 📢 Talks
 
