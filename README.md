@@ -36,7 +36,7 @@ Core maintainer of [`RxAngular`](https://github.com/rx-angular/rx-angular).
 * **NG ROME** • 🎥 [**Watch Video**](https://www.youtube.com/watch?v=FF66q_i-P0I) • 📊 [**Slides**](https://docs.google.com/presentation/d/1rVKdU1QghWXSTdDBhOzjIA9KrcYq1QNFbYekgref5ZI/edit?usp=drive_link)
 
 ### 🎉 Peak Performance with Partytown
-* **Ng Vienna Meetup** • 🎥 [**Watch Video**](https://youtu.be/16vzSoeem5k?t=14510) • 📊 [**Slides**](https://docs.google.com/presentation/d/1NQ2DXfPDaYpyA6IRpz9EpIvRkQXNm7Z62eenaq4ay3g/edit?usp=sharing)
+* **Performance.sync** • 🎥 [**Watch Video**](https://www.youtube.com/watch?v=rFrqJQshh6M) • 📊 [**Slides**](https://docs.google.com/presentation/d/1gHCuXNrEMWHPfJs84YdoZpbV-h-ZCxuEnG6G_Wjp158/edit?usp=sharing)
 
 ### 🔍 Analyze the JS Heap and detect Memory Leaks
 * **Conf42: JavaScript** • 🎥 [**Watch Video**](https://www.youtube.com/watch?v=8c7c9_aa8fY) • 📊 [**Slides**](https://docs.google.com/presentation/d/174oBjL3ta8IeMdv45sivT6gZudQLoOv9PcwsmnUw_eA/edit?usp=drive_link)
